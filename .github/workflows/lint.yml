@@ -30,7 +30,7 @@ jobs:
         # shellcheck reports issues, so the step (and therefore the
         # gh-pr-checks line) shows green while still rendering the
         # findings in the job log as advisory feedback.
-        uses: raven-actions/actionlint@205b530c5d9fa8f44ae9ed59f341a0db994aa6f8  # v2.1.2
+        uses: raven-actions/actionlint@b2c081142d48083ced1b35912160cab58b91b816  # v2.3.0
         with:
           matcher: true
           fail-on-error: false
